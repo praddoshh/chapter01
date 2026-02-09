@@ -1,0 +1,81 @@
+📝 Variables and Data Types Worksheet
+
+Instructions:
+Answer the following questions based on your understanding of variable declarations and data types in JavaScript.
+Questions are arranged from easy to hard.
+Write code where required and explain your reasoning briefly.
+Easy (1-4)
+
+1.
+Which keyword would you use to declare a variable whose value will never change?
+a) var
+b) let
+c) const 
+Ans. const
+2.
+What will be the output of this code?
+
+console.log(x);
+var x = 5;
+Explain your answer.
+Ans. undefined due to hoisting
+3.
+Is the following code valid? Why or why not?
+
+let a = 10;
+let a = 20;
+Ans. No . Redeclaration Error
+4.
+Identify the data type of each variable:
+
+let name = "Bob";//String
+let score = 99;//Number
+let isActive = false;//Boolean
+let nothing = null;//null
+let notDefined;//undefined
+Medium (5-7)
+5.
+What is the difference between let and var in terms of scope?
+Ans. let is block scope where var is function scope.
+6.
+What will be the output of this code?
+
+const arr = [1, 2, 3];
+arr.push(4);
+console.log(arr);
+Can you explain why this is allowed, even though arr is a const?
+Ans.[1,2,3,4] because of const keyword is only constant when data type is primitive but array is not a primitive data type 
+7.
+Write code to demonstrate the difference between primitive and reference assignment.
+let primitive=20;
+letreference={
+    name:"Pradosh",
+    "std id":1019
+};
+Hard (8-10)
+8.
+What will this code print? Explain why.
+
+let a = { value: 5 };
+let b = a;
+b.value = 10;
+console.log(a.value);
+
+Ans. 10,because complex use heap.
+9.
+Is this code valid? Why or why not?
+
+const x;
+x = 10;
+Ans. not,because const does not support only declaration.
+10.
+Which of the following are primitive types in JavaScript?
+a) String
+b) Object
+c) Boolean
+d) Array
+e) BigInt
+f) Function
+Ans.String,Boolean,BigInt,
+✅ Bonus:
+Try to answer all questions without running the code first. Then test your answers in a JavaScript environment to check your understanding!
